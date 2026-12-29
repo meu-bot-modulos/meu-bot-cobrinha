@@ -1,0 +1,46 @@
+{
+  "produto": "meu-bot-cobrinha",
+  "modulos": [
+    {
+      "id": "cobrinha",
+      "rotulo": "Jogo da cobrinha",
+      "descricao": "Com todas as abas fechadas, a cobrinha ocupa a tela do meu-bot no lugar da página Módulos: um passatempo para enquanto o agente trabalha. O jogo já vem no app; este módulo é o que o põe na tela sem abas desta máquina.",
+      "versao": "0.1.0",
+      "pasta": "cobrinha",
+      "instalar": "instalar.sh",
+      "desinstalar": "desinstalar.sh",
+      "categoria": "Passatempo",
+      "guia": {
+        "paraQue": "Jogar enquanto espera. Com este módulo ligado, fechar todas as abas do meu-bot mostra a cobrinha em vez da página Módulos. As setas ou W A S D viram a cobrinha, e segurar a tecla acelera.",
+        "cuidados": [
+          "Vale na máquina em que o módulo está ligado: cada janela do meu-bot mostra a cobrinha se a máquina dela tem o módulo.",
+          "Se a página de outro módulo foi escolhida para abrir ao fechar todas as abas, ela vem antes da cobrinha. No cartão Jogo da cobrinha, \"Usar a cobrinha\" devolve a tela a ela.",
+          "Nada roda na máquina: o jogo é do próprio app, e este módulo não põe nada na conversa do agente."
+        ],
+        "texto": [
+          "Ligue o módulo (instalar já o deixa ligado).",
+          "Feche todas as abas do meu-bot: a cobrinha aparece.",
+          "As setas ou W A S D viram; segurar a tecla acelera.",
+          "Para tirar, desligue o módulo aqui ou remova em Módulos › Meus módulos: a tela sem abas volta a ser a página Módulos."
+        ]
+      },
+      "passos": [
+        {
+          "id": "ligar",
+          "titulo": "Ligue o módulo",
+          "texto": "O instalador não põe nada na máquina: ligar só diz ao meu-bot que, aqui, a cobrinha ocupa a tela sem abas.",
+          "conclui": "ligado"
+        },
+        {
+          "id": "jogar",
+          "titulo": "Feche todas as abas",
+          "texto": "Feche a última aba do meu-bot. A cobrinha aparece no lugar da página Módulos. As setas ou W A S D viram; segurar a tecla acelera.",
+          "conclui": "manual"
+        }
+      ],
+      "requisitos": [
+        "Um meu-bot com abas (os apps de uma página só não têm tela sem abas)"
+      ]
+    }
+  ]
+}
