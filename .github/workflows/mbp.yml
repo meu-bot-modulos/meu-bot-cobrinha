@@ -13,3 +13,6 @@ permissions:
 jobs:
   mbp:
     uses: meu-bot-modulos/meu-bot-protocol/.github/workflows/validar.yml@v1
+    with:
+      # A prova do ciclo: os scripts instalam duas vezes, desligam duas vezes e ligam de novo, como o app faria.
+      ciclo: true
